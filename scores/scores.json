@@ -1,0 +1,9 @@
+[
+  {"student": "Aarav", "subject": "Maths", "score": 78},
+  {"student": "Diya", "subject": "Maths", "score": 92},
+  {"student": "Kabir", "subject": "Maths", "score": 65},
+  {"student": "Meera", "subject": "Maths", "score": 88},
+  {"student": "Rohan", "subject": "Maths", "score": 54},
+  {"student": "Sara", "subject": "Maths", "score": 101},
+  {"student": "Vikram", "subject": "Maths", "score": "absent"}
+]
