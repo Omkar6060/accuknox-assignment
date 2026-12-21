@@ -26,16 +26,16 @@ CREATE TABLE IF NOT EXISTS book_authors (
 """
 
 def fetch_books(query, limit=20):
-	params = {"q": query, "fields": FIELDS, "limit": limit}
-	headers = {"User-Agent": "Omkar"}
-	for attempt in range(2):
-		resp = requests.get(API_URL, params=params, headers=headers, timeout=10)
-		if(resp.status_code == 429 or resp.status_code >= 500) and attempt == 0:
-			time.sleep(2)
-			continue
-		resp.raise_for_status()
-		return resp.json().get("docs", [])
-	return []
+    params = {"q": query, "fields": FIELDS, "limit": limit}
+    headers = {"User-Agent": "Omkar"}
+    for attempt in range(2):
+        resp = requests.get(API_URL, params=params, headers=headers, timeout=10)
+        if(resp.status_code == 429 or resp.status_code >= 500) and attempt == 0:
+            time.sleep(2)
+            continue
+        resp.raise_for_status()
+        return resp.json().get("docs", [])
+    return []
 
 def init_db(path):
     conn = sqlite3.connect(path)
